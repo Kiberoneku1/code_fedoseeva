@@ -1,0 +1,22 @@
+body {
+font-family: Arial, sans-serif;
+background: #f0f3f5;
+text-align : center;
+padding: 30xp;
+} textarea{ widht:60 ; font-size: 16xp ; padding: 10xp;}
+button{
+padding:10xp 20 xp;
+margin-top: 8 xp;
+background: #4CAF50;
+color: white;
+border: none;
+border-radius: 6 xp;
+cursor: pointer
+} button:hover {background: #45a049;}
+.result{
+margin-top: 20xp;
+background: white;
+display: inline-block;
+padding:15xp;
+border-radius: 10xp;
+box-shadow: 0 0 10xp #ccc;}

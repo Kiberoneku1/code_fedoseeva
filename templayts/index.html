@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Мой первый сайт с мозгами - Урок 1</title>
+    <link rel = "stylesheet" href="{{ url_for('static', filename='style.css')}}">
+
+</head>
+<body>
+    <h1>Мой первый сайт с мозгами</h1>
+        <p>Сегодня научимся отправлятьданные на сервер и получать ответ.</p>
+        <form method="post">
+        <label for = "message">Напиши ,как ты себя чувствуешь:</label><br>
+            <textarea id="message" name="message" rows="4 cols="50"
+               placeholder="например: сегодня у меня хорошое настроение!">{{ user_text }}</textarea><br>
+            <button type="submit">Отправить</button>
+        </form>
+    {% if recommendation  %}
+    <div class="result">
+        <h3>Рекомендация:</h3>
+        <p>Рекомендация: {{recommtndation}}</p>
+        <p>определение ии: {{result}}</p>
+        <p>процент определения ии: {{result1}}</p>
+    </div>
+{% endif %}
+
+
+    <p>После отправки тебя перенаправит на страницу с ответом сервера.</p>
+
+</body>
+</html>
